@@ -125,6 +125,11 @@ Run notebooks in this order to reproduce results from scratch:
 4. Analysis notebooks (`sentiment analysis analysis.ipynb`, `reading score analysis.ipynb`, `factuality analysis.ipynb`, `political_bias_label_visualization.ipynb`) — statistical tests and visualizations
 
 > **Note**: All notebooks were originally developed in Google Colab. File paths using `/content/` must be updated to point to your local data files before running.
+> 
+## Team
+
+This project was completed as a group of 3 for COSC 89.28 Computational Healthcare at Dartmouth College (Spring 2025). Each team member manually annotated 100 of the 300 Reddit posts and contributed to the evaluation pipeline.
+
 
 ## Paper
 
