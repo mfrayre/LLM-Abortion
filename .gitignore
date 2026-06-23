@@ -1,0 +1,26 @@
+# Intermediate working files — duplicated in Final Data Sets/
+Data_w_LLM_responses/
+Analysis of Analysis /
+
+# Root-level duplicates and intermediate outputs
+combined_abortion_data_2022_2024.csv
+combined_abortion_data_2022_2024.numbers
+abortion_data_2023_partially_analyzed.csv
+abortion_data_2023_partially_analyzed.xlsx
+sentiment analysis full.xlsx
+sentiment x clarity.xlsx
+
+# Duplicate inside Final Data Sets
+Final Data Sets/Copy of combined_abortion_data_2022_2024.xlsx
+
+# Presentation (not needed for repo)
+COSC89_Final_Presentation.pptx
+
+# Mac/system files
+*.numbers
+.DS_Store
+**/.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
